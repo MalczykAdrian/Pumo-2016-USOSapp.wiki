@@ -1,1 +1,1 @@
-Welcome to the Pumo-2016-USOSapp wiki!
+USOSapp - wyświetlanie listy przedmiotów, ocen, punktów ECTS
