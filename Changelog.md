@@ -1,0 +1,1 @@
+Dużo zmian mordo
